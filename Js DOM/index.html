@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Try dom</title>
+    
+</head>
+<body>
+    <main id="main-container">
+        <section id="morning_food">
+
+        <div class="food">
+    
+            <h2 class="bg-sky-50">This is my first try of javascript dom.</h2>
+            <p>Let's create a list.</p>
+            <ul type="disc">List of snacks:
+                <li>Pufffed rice</li>
+                <li>Bread and butter</li>
+                <li>Eggs and fried rice</li>
+                <li>Coffee and Bisquits</li>
+            </ul>
+        </div>
+    </section>
+    <section id="noon_food">
+        <div class="food">
+            <p>Lunch list.</p>
+            <ul type="disc">Todays menu:
+                <li>Rice</li>
+                <li>FIsh</li>
+                <li>soup</li>
+                <li>Desert</li>
+            </ul>
+        </div>
+    </section>
+    </main>
+    <section id="morning_food">
+
+        <div class="food">
+    
+            <h2 class="bg-sky-50">This is my first try of javascript dom.</h2>
+            <p>Let's create a list.</p>
+            <ul type="disc">List of snacks:
+                <li>Pufffed rice</li>
+                <li>Bread and butter</li>
+                <li>Eggs and fried rice</li>
+                <li>Coffee and Bisquits</li>
+            </ul>
+        </div>
+    </section>
+    <section id="noon_food">
+        <div class="food">
+            <p>Lunch list.</p>
+            <ul type="disc">Todays menu:
+                <li>Rice</li>
+                <li>FIsh</li>
+                <li>soup</li>
+                <li>Desert</li>
+            </ul>
+        </div>
+    </section>
+    <section>
+        <div id="playerlist">
+            <h1>Our beloved players:</h1>
+            <ul type="disc" class="playerName">
+                <li>Durjoy</li>
+                <li>Nobin</li>
+                <li>Nicolas</li>
+                <li>Titas</li>
+                <li>Ashraf</li>
+            </ul>
+        </div>
+    </section>
+    <script>
+
+        // const list=document.getElementsByTagName('li');
+        // console.log(list);
+        // const foody=document.querySelectorAll('#noon_food .food ul li');
+        // console.log(foody);
+        // for(let x of foody){
+        //     console.log(x.innerText);
+        // }
+        const tool=document.querySelector('#morning_food .food h2');
+        tool.setAttribute('title','edited by nobin');
+    </script>
+    <script type="text/javascript" src="child.js"></script>
+    <script type="text/javascript" src="append.js"></script>
+</body>
+</html>

@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Togglong using Js</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="daisy.css">
+</head>
+<body class="">
+    <div class="form-box mx-50 mt-20 mb-10">
+        <h1 class="mb-5">Your Current Balance: $<span id="set-amount" class="text-red-700 font-bold">4500</span></h1>
+
+        <button id="add-money-btn" class="font-semibold mr-10 mb-2">Add money</button>
+        <button id="cashout-money-btn" class="font-semibold mb-2.5">Cash Out</button>
+
+        <div id="cashout" class="hidden">
+            <h3 class="font-bold sty">Cashout</h3>
+            <form action="">
+                <label for="">Amount</label><br>
+                <input id="out-amount" type="text" class="border-1 rounded-lg  mt-2 mb-4 p-2.5"><br>
+                <label for="">Account NO:</label><br>
+                <input type="text" placeholder="251xxxxxx" class="border-1 rounded-lg mt-2 p-2.5"><br>
+                <label for="">Pin NO:</label><br>
+                <input type="text" name="" id="" class="border-1 rounded-lg mt-2 p-2.5"><br>
+                <label for="">Referel</label><br>
+                <input type="text" class="border-1 rounded-lg  mt-2 mb-4 p-2.5"><br>
+                <button type="button" id="out-btn" class=" p-2 rounded-lg font-semibold bg-blue-800 text-white w-50">Submitt</button>
+            </form>
+        </div>
+        <div id="cash-add">
+            <h3 class="font-bold sty">Add Money</h3>
+            <form action="">
+                <label for="">Account NO:</label><br>
+                <input type="text" placeholder="251xxxxxx" class="border-1 rounded-lg mt-2 p-2.5"><br>
+                <label for="">Pin NO:</label><br>
+                <input type="text" name="" id="" class="border-1 rounded-lg mt-2 p-2.5"><br>
+                <label for="">Amount</label><br>
+                <input id="add-amount" type="text" class="border-1 rounded-lg  mt-2 mb-4 p-2.5"><br>
+                <button type="button" id="add-btn" class=" p-2 rounded-lg font-semibold bg-blue-800 text-white w-50">Submitt</button>
+            </form>
+        </div>
+    </div>
+    <script>
+        
+        // Mathematical section
+        
+
+        const addBtn=document.getElementById('add-btn');
+        const outBtn=document.getElementById('out-btn');
+        
+        addBtn.addEventListener('click',function(){
+            const addAmount=document.getElementById('add-amount').value;
+
+            if (addAmount === "" || isNaN(addAmount)) {
+                alert('Please provide a valid value.');
+                return;
+            }
+            const setAmount=document.getElementById('set-amount');
+            const total=parseInt(setAmount.innerText)+parseInt(addAmount);
+            setAmount.innerText=total;
+            document.getElementById("add-amount").value = "";
+        })
+        
+        
+        outBtn.addEventListener('click',function(){
+            const outAmount=document.getElementById('out-amount').value;
+            const setAmount=document.getElementById('set-amount');
+
+             if (outAmount === "" || isNaN(outAmount)) {
+                alert('Please provide a valid number.');
+                return;
+            }
+            if (parseInt(outAmount)>parseInt(setAmount.innerText)) {
+                alert('Insufficient balance!');
+                return;
+            }
+            const result=parseInt(setAmount.innerText)-parseInt(outAmount);
+            setAmount.innerText=result;
+            document.getElementById("out-amount").value = "";
+        })
+
+
+        
+
+
+
+
+        // Toggling section
+        document.getElementById('add-money-btn').addEventListener('click', function (e) {
+            e.preventDefault();
+            document.getElementById('cash-add').style.display = 'block';
+            document.getElementById('cashout').style.display = 'none';
+        });
+
+        document.getElementById('cashout-money-btn').addEventListener('click', function (e) {
+            e.preventDefault();
+            document.getElementById('cash-add').style.display = 'none';
+            document.getElementById('cashout').style.display = 'block';
+        });
+
+    </script>
+</body>
+</html>

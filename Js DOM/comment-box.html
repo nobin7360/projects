@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comment adding in a default design</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <style>
+        .comment{
+            border: 2px solid green;
+            padding: 8px;
+            border-radius: 8px;
+            font-size: 18px;
+            font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif, Geneva, Verdana, sans-serif;
+        }
+    </style>
+</head>
+<body>
+    <h1>New input added over prvious class list and do the same design</h1>
+    <section id="comment-container">
+        <div id="comment-add">
+            <h3>Passeges</h3>
+            <p class="comment">Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptates, minima consectetur molestiae et possimus facilis labore ea deleniti, excepturi ex beatae magni tenetur at sit. Veniam deleniti illum sed laborum.</p>
+            <p class="comment">Repudiandae nihil iure doloribus laudantium officia possimus voluptate veniam ratione minus, fugit voluptates, explicabo voluptas, ipsa quam laborum accusantium provident veritatis velit. Minima est porro ipsa dolorem, libero maiores laboriosam.</p>
+            <p class="comment">Tempore voluptatem provident exercitationem ad dolorum velit. Nam ipsa dignissimos maxime asperiores fugit nesciunt amet vero expedita est perferendis excepturi, sequi tenetur eos quisquam reprehenderit. Rem laborum provident doloremque soluta?</p>
+        </div>
+        <textarea name="" id="text-write" cols="60" rows="4" id="text-area"></textarea><br>
+        <button id="submit" class="btn btn-danger px-4 py-2 rounded-">Submit</button>
+    </section>
+
+    <script>
+        const btnSubmit=document.getElementById('submit').addEventListener('click',function(){
+            const writtenText=document.getElementById('text-write');
+            const textValue=writtenText.value;
+            const box=document.getElementById('comment-add');
+            const newelement=document.createElement('p');
+            newelement.classList.add('comment');
+            newelement.innerText=textValue;
+            box.append(newelement);
+
+            writtenText.value='';
+        })
+    </script>
+</body>
+</html>

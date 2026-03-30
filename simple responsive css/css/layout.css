@@ -1,0 +1,50 @@
+
+.header,.nav,.main,.sidebar,.advertise,.footer{
+    background-color: bisque;
+    border: 2px solid orangered;
+    border-radius: 5px;
+    padding: 5px;
+}
+.header{
+    grid-area: header;
+}
+.nav{
+    grid-area: nav;
+}
+.main{
+    grid-area: main;
+}
+.sidebar{
+    grid-area: sidebar;
+}
+.advertise{
+    grid-area: advertise;
+}
+.footer{
+    grid-area: footer;
+}
+.container{
+    display: grid;
+    gap: 10px;
+    grid-template-areas: 
+    "header header header"
+    "nav main sidebar"
+    "nav main advertise"
+    "footer footer footer"
+    ;
+}
+ul li{
+    list-style: none;
+}
+a{
+    text-decoration: none;
+}
+.aside{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    justify-content: space-between;
+}
+.sidebar,.advertise{
+    height: 60px;
+}

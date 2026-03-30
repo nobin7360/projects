@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transform</title>
+    <style>
+        body{
+            margin-left: 50px;
+        }
+        .container ,.Inner{
+            width: 200px;
+            height: 200px;
+
+        }
+        .container{
+            border: 2px solid steelblue;
+            background-color: aquamarine;
+        }
+        .Inner{
+            border: 2px solid brown;
+            background-color: palegoldenrod;
+            /* transform: scale(.5);
+            transform: rotate(50deg); */
+            /* transform: translateX(50px); */
+            /* transform: scale(.5) rotate(45deg) translateX(90px); */
+        }
+        .Inner:hover{
+            transform:  translateX(50px) scale(.7) rotate(45deg);
+
+        }
+    </style>
+</head>
+<body>
+    <h2>explore transform and translate</h2>
+    <!-- .container*3{Container $}>.Inner{Inner $} -->
+        <div class="container">
+            <div class="Inner">Inner 1</div>
+        </div>
+        <div class="container">
+            <div class="Inner">Inner 2</div>
+        </div>
+        <div class="container">
+            <div class="Inner">Inner 3</div>
+        </div>
+</body>
+</html>

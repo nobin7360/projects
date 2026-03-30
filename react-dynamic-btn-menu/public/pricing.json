@@ -1,0 +1,41 @@
+[
+  {
+    "id": 1,
+    "name": "Basic Plan",
+    "price": "$29/month",
+    "description": "Perfect for beginners who want access to essential gym equipment.",
+    "features": [
+      "Access during staffed hours",
+      "Cardio & strength equipment",
+      "Locker room access",
+      "1 free fitness assessment"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Pro Plan",
+    "price": "$59/month",
+    "popular":"Most Popular",
+    "description": "Great for regular gym-goers looking for flexibility and classes.",
+    "features": [
+      "24/7 gym access",
+      "Group fitness classes",
+      "Free Wi-Fi & water station",
+      "2 guest passes per month",
+      "Body composition tracking"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Elite Plan",
+    "price": "$99/month",
+    "description": "For dedicated members who want personal coaching and premium perks.",
+    "features": [
+      "Unlimited 24/7 access",
+      "Personal training (2 sessions/month)",
+      "Nutrition consultation",
+      "Sauna & steam room access",
+      "Exclusive events & workshops"
+    ]
+  }
+]

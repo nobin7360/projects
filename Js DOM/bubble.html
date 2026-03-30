@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>event bubble</title>
+    <style>
+        body{
+            border: 2px solid red;
+            margin: 2px;
+        }
+        section{
+            border: 2px solid rgb(0, 255, 72);
+            margin: 2px;
+        }
+        ul{
+            border: 2px solid purple;
+            margin: 2px;
+        }
+        li{
+            border: 2px solid blue;
+            margin: 2px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Explore Bubble Event</h1>
+    <section id="list-container">
+        <h3>List of things</h3>
+        <!-- ol>li#item-$*6>lorem2 -->
+         <ol id="item-list">
+            <li id="item-1">Lorem, ipsum.</li>
+            <li id="item-2">Molestiae, neque?</li>
+            <li id="item-3">Fuga, libero.</li>
+            <li id="item-4">Dicta, accusantium?</li>
+            <li id="item-5">Quisquam, ratione.</li>
+            <li id="item-6">Sapiente, earum?</li>
+         </ol>
+    </section>
+
+    <script>
+
+        // list item 2 click handaler
+        document.getElementById('item-2').addEventListener('click',function(event){
+            console.log('Item 2 has been clicked');
+            // event.stopPropagation();
+            event.stopImmediatePropagation();
+            
+        })
+        document.getElementById('item-2').addEventListener('click',function(event){
+            console.log('Item 2 has been clicked');
+            
+            
+        })
+        document.getElementById('item-2').addEventListener('click',function(event){
+            console.log('Item 2 has been clicked');
+            
+            
+        })
+
+
+        // ol click handaler
+        document.getElementById('item-list').addEventListener('click',function(){
+            console.log('Ol clicked');
+            
+        })
+
+        // section click handaler
+        document.getElementById('list-container').addEventListener('click',function(){
+            console.log('section clicked');
+            
+        })
+    </script>
+</body>
+</html>

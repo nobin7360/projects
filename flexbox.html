@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flexbox</title>
+    <style>
+        .flexbox-container{
+            display: flex;
+            flex-wrap: wrap;
+            /* align-items: center; */
+            border: 1px solid blue;
+            justify-content: center;
+            
+        }
+        .box{
+            border: 1px solid tomato;
+            width: 200px;
+            align-items: center;
+        }
+        .form-box{
+            margin-top: 20px;
+        }
+        .box-container{
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .box-container label {
+            margin-top: 20px;
+            margin-right: 250px;
+        }
+        .box-container input{
+            width: 300px;
+            text-align: center;
+        }
+        
+    </style>
+</head>
+<body>
+    <h2>Flexbox uses</h2>
+    <div class="flexbox-container">
+        <div class="box">1</div>
+        <div class="box">2</div>
+        <div class="box">3</div>
+        <div class="box">4</div>
+        <div class="box">5</div>
+        <div class="box">6</div>
+        <div class="box">7</div>
+        <div class="box">8</div>
+        <div class="box">9</div>
+        <div class="box">10</div>
+    </div>
+    <div class="form-box">
+        <div class="box-container">
+            <label for="name">Name</label>
+            <input type="text"placeholder="nobin chandra" id="name" >
+            <label for="email">Email</label>
+            <input type="email"placeholder="nobinchandra1@gmail.com" id="email">
+            <label for="pass">Password</label>
+            <input type="password" placeholder="8g6s7/8" id="pass">
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pseudo class</title>
+    <style>
+        p:hover{
+            color: darkblue;
+            font-size: 18px;
+            font-weight: 600;
+        }
+        a:visited{
+            color: burlywood;
+            list-style-type: none;
+            font-weight: 600;
+        }
+        button:hover{
+            transition: cubic-bezier(0.075, 0.82, 0.165, 1);
+            color: aliceblue;
+        }
+        li:nth-child(2n){
+            color: aquamarine;
+            font-size: large;
+        }
+    </style>
+</head>
+<body>
+    <p>Pseudo class use to define specific state of a elements like: hover, active, visited,lang</p>
+    <a href="google.com">GO</a>
+    <button>click</button>
+    <ul>
+        <li>menu</li>
+        <li>menu</li>
+        <li>menu</li>
+        <li>menu</li>
+        <li>menu</li>
+        <li>menu</li>
+        <li>menu</li>
+        <li>menu</li>
+        <li>menu</li>
+    </ul>
+</body>
+</html>

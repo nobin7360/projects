@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #todo-container{
+            margin: 60px auto;
+            display: grid;
+            grid-template-columns: repeat(3,1fr);
+            gap: 20px;
+        }
+        .card{
+            border: 1px solid darkblue;
+            border-radius: 12px;
+            padding: 10px 15px;
+            box-shadow: 4px 5px 5px 1px rgb(25, 25, 53);
+            height: 250px;
+        }
+        button{
+            padding: 5px 8px;
+            border: none;
+            background-color: black;
+            color: rgb(255, 255, 255);
+            border-radius: 5px;
+            font-weight: 600;
+        }
+        #completed{
+            font-weight: 600;
+            color: brown;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+    </style>
+</head>
+<body>
+    <button onclick="todoLoad()">Click here</button>
+    <div id="todo-container">
+        
+    </div>
+
+    
+    <script src="todo.js"></script>
+</body>
+</html>
